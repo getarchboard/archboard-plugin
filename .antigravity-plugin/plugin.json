@@ -2,9 +2,9 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "archboard",
   "displayName": "Archboard",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Create, read and edit architecture, Kubernetes, C4, flowchart and ER diagrams on a live Archboard canvas that your team keeps editing.",
-  "logo": "assets/logo.svg",
+  "logo": "assets/icon.png",
   "suggestedPrompts": [
     "Create an Archboard diagram of a checkout service with an API gateway, orders and payments services and a Postgres database",
     "List my Archboard diagrams and summarize the most recently updated one",
