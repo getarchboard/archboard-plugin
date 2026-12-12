@@ -1,6 +1,6 @@
 ---
 name: archboard-diagramming
-description: Guide for drawing, reading and editing Archboard diagrams with the Archboard MCP tools: workflow, document format, layout rules, plan limits, errors, and working live next to people on the canvas.
+description: "Guide for drawing, reading and editing Archboard diagrams with the Archboard MCP tools: workflow, document format, layout rules, plan limits, errors, and working live next to people on the canvas."
 ---
 
 # Archboard diagramming
