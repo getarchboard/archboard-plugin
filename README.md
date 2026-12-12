@@ -46,7 +46,7 @@ Manifests in this repository, by app:
 | `.cursor-plugin/plugin.json`, `mcp.json` | Cursor |
 | `.antigravity-plugin/plugin.json`, `mcp.json` | Antigravity |
 | `gemini-extension.json` | Gemini CLI |
-| `chatgpt/` | ChatGPT and Codex plugin package |
+| `chatgpt/` | Source for the ChatGPT and Codex plugin package. `mcp.json.txt` is packaged as `mcp.json`; the `.txt` name keeps this OpenAI-only server entry (it carries OpenAI's OAuth setting) from being read as a Claude Code MCP config |
 | `skills/archboard-diagramming/SKILL.md` | Skill: the Archboard diagramming guide |
 | `server.json` | MCP Registry entry |
 
