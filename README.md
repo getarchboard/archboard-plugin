@@ -1,5 +1,7 @@
 # Archboard plugin
 
+![Archboard logo](assets/icon.png)
+
 Archboard is a hosted diagram workspace for architecture, Kubernetes, C4, flowcharts, ER diagrams, mind maps and boards.
 This repository connects AI apps to the Archboard MCP server, so an assistant can read, create and edit diagrams on the
 same live canvas your team uses. Every node has a type from a node pack, so the result stays a structured diagram that
@@ -46,6 +48,7 @@ Manifests in this repository, by app:
 | `gemini-extension.json` | Gemini CLI |
 | `chatgpt/plugin.json` | Manifest for the ChatGPT and Codex plugin package. The package's `mcp.json`, which carries OpenAI's OAuth setting, is added when the package is built, so this repository holds no MCP config that only OpenAI should read |
 | `skills/archboard-diagramming/SKILL.md` | Skill: the Archboard diagramming guide |
+| branch `claude-directory` | What the Claude plugin directory reads: only the Claude plugin's own files, kept in step with this branch |
 | `server.json` | MCP Registry entry |
 
 ## Sign-in and access
