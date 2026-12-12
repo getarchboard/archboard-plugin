@@ -1,7 +1,5 @@
 # Archboard plugin
 
-![Archboard logo](.claude-plugin/icon.png)
-
 Archboard is a hosted diagram workspace for architecture, Kubernetes, C4, flowcharts, ER diagrams, mind maps and boards.
 This repository connects AI apps to the Archboard MCP server, so an assistant can read, create and edit diagrams on the
 same live canvas your team uses. Every node has a type from a node pack, so the result stays a structured diagram that
